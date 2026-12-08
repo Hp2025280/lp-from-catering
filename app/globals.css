@@ -28,7 +28,7 @@
 h1,h2{letter-spacing:-.025em;font-weight:400}
 h1 em,h2 em{font-style:normal;color:var(--color-accent)}
 .eyebrow,.step-number,.benefits svg{color:var(--color-accent)}
-.hero-image .cover{filter:brightness(.72)}
+.hero-image .cover{filter:brightness(.88)}
 .intro,.how-section,.why{color:var(--color-foreground)}
 .christmas-menu,.offer-section,.faq-section{background:var(--color-muted);color:var(--color-foreground)}
 .holiday-details,.offer-content{background:var(--color-background);color:var(--color-foreground)}

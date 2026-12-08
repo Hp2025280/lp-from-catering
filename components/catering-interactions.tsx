@@ -25,7 +25,10 @@ function track(event: string, details: Record<string, unknown> = {}) {
   const analytics = window as AnalyticsWindow
   analytics.dataLayer = analytics.dataLayer || []
   analytics.dataLayer.push({ event, ...payload })
-  if (typeof analytics.fbq === 'function') analytics.fbq('trackCustom', event, payload)
+  if (typeof analytics.fbq === 'function') {
+    analytics.fbq('trackCustom', event, payload)
+    if (event === 'click_to_call') analytics.fbq('track', 'Contact', payload)
+  }
 }
 
 export function Tracking() {

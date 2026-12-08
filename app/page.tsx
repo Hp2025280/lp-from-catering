@@ -29,7 +29,7 @@ export default function Page() {
             <p className="contact-note">Reservations & information: <PhoneNumber section="hero_phone" /></p>
           </div>
         </div>
-        <div className="hero-image"><Image src="/brazilian-feast.png" alt="An illustrated representation of a Brazilian-inspired feast shared at a table" fill priority sizes="(max-width: 768px) 100vw, 55vw" className="cover" /><span className="image-caption">A taste of Brazil, made for sharing.</span></div>
+        <div className="hero-image"><Image src="/hero-dishes.webp" alt="From Brazil dishes: chocolate cake, shrimp moqueca with rice, and crispy chicken wings" fill priority sizes="(max-width: 768px) 100vw, 55vw" className="cover" /><span className="image-caption">A taste of Brazil, made for sharing.</span></div>
       </section>
 
       <ChristmasMenu />
